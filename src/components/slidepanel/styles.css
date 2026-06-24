@@ -9,7 +9,7 @@
     backdrop-filter: blur(10px);
     transition: right 0.4s ease-in-out;
     z-index: 2000;
-    padding: 60px 30px 30px;
+    padding: 60px 44px 30px;
     overflow-y: auto;
 }
 
@@ -20,7 +20,7 @@
 .closeBtn {
     position: absolute;
     top: 20px;
-    right: 30px;
+    right: 44px;
     font-size: 40px;
     color: var(--white);
     cursor: pointer;
