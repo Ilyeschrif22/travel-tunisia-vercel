@@ -89,14 +89,9 @@
     flex-wrap: wrap;
 }
 
-.footer-socials a {
+.footer-socials span {
     color: #d1d5db;
-    text-decoration: none;
     font-size: 16px;
-}
-
-.footer-socials a:hover {
-    color: var(--main-color);
 }
 
 .footer-bottom {

@@ -47,10 +47,10 @@ const Footer = () => {
           </ul>
 
           <div className="footer-socials">
-            <a href="#">Facebook</a>
-            <a href="#">Twitter</a>
-            <a href="#">Instagram</a>
-            <a href="#">WhatsApp</a>
+            <span>Facebook</span>
+            <span>Twitter</span>
+            <span>Instagram</span>
+            <span>WhatsApp</span>
           </div>
         </div>
       </div>

@@ -5,7 +5,7 @@ import "./styles.css";
 
 const SlidePanel = ({ isMenuOpen, closeMenu, currentLang, changeLanguage }) => {
     const { t } = useTranslation();
-    const [setLangOpen] = useState(false);
+    const [, setLangOpen] = useState(false);
     const dropdownRef = useRef(null);
 
     useEffect(() => {
