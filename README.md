@@ -6,8 +6,6 @@ A React-based web application for discovering authentic tours and cultural exper
 
 Travel Tunisia is a tourism platform that showcases the beauty of Tunisia through expert tours featuring ancient ruins, magnificent beaches, and vibrant culture. The platform connects travelers with local guides for authentic Tunisian experiences.
 
-**Live Demo:** [https://traveltunisia.vercel.app/](https://traveltunisia.vercel.app/)
-
 ## Preview
 
 Preview
